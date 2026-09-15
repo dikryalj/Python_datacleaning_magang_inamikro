@@ -44,10 +44,12 @@ Berikut adalah perbandingan lengkap seluruh versi yang tersedia dalam repositori
 
 ---
 
-## 📁 Detail Isi Dokumentasi Tiap Folder
+## 📁 Detail Isi Dokumentasi & Tampilan Interface Tiap Folder
 
 ### 📁 1. `M-datacleaning01` — *Pipeline v2.0 (Baseline Multi-Stage Cleaner)*
 > **Skrip Utama:** `sql_cleaner.py` (98.1 KB)
+
+![Tampilan Interface M-datacleaning01](img/M-datacleaning01.png)
 
 * **Tipe Engine:** RapidFuzz (Similarity Threshold 85%) + Exact Match Deduplication.
 * **Skema Input:** 3 File SQL Relasional:
@@ -68,6 +70,8 @@ Berikut adalah perbandingan lengkap seluruh versi yang tersedia dalam repositori
 ### 📁 2. `M-datacleaning02` — *Pipeline v2.0 (Revisi & Snapshot Review)*
 > **Skrip Utama:** `sql_cleaner.py` (98.1 KB)
 
+![Tampilan Interface M-datacleaning02](img/M-datacleaning02.png)
+
 * **Tipe Engine:** RapidFuzz (Similarity 85%) + Exact Match Deduplication.
 * **Skema Input:** 3 File SQL (`core_business_type.sql`, `core_business_category.sql`, `data_sales_merchant.sql`).
 * **Keterangan:** Merupakan folder snapshot / isolasi pengujian dari versi 2.0 untuk keperluan revisi iteratif dan validasi ulang hasil cleaning baseline tanpa mengubah direktori utama `M-datacleaning01`. Fitur dan algoritmanya identik dengan `M-datacleaning01`.
@@ -76,6 +80,8 @@ Berikut adalah perbandingan lengkap seluruh versi yang tersedia dalam repositori
 
 ### 📁 3. `M-datacleaning03` — *Engine v3.0 (Standalone Rule-Based Classifier)*
 > **Skrip Utama:** `sql_merchant_cleaner.py` (79.6 KB)
+
+![Tampilan Interface M-datacleaning03](img/M-datacleaning03.png)
 
 * **Tipe Engine:** Standalone Rule-Based Classification Engine (`BUSINESS_RULES`).
 * **Jumlah Keyword:** **201 Keywords** mencakup 13+ Sektor Industri.
@@ -93,6 +99,8 @@ Berikut adalah perbandingan lengkap seluruh versi yang tersedia dalam repositori
 ### 📁 4. `M-datacleaning04` — *Engine v4.0 (Enhanced Niche & Multi-Column Classifier)*
 > **Skrip Utama:** `sql_merchant_cleaner.py` (110.7 KB)
 
+![Tampilan Interface M-datacleaning04](img/M-datacleaning04.png)
+
 * **Tipe Engine:** Standalone Multi-Column Rule-Based Classification Engine.
 * **Jumlah Keyword:** **714 Keywords** (+255% dibanding v3.0).
 * **Peningkatan Fitur:**
@@ -108,6 +116,8 @@ Berikut adalah perbandingan lengkap seluruh versi yang tersedia dalam repositori
 
 ### 📁 5. `M-datacleaning05` — *Engine v5.0 (Ultimate Macro & Micro Classifier — Versi Terbaru)*
 > **Skrip Utama:** `sql_merchant_cleaner.py` (124.5 KB — *Versi Terlengkap*)
+
+![Tampilan Interface M-datacleaning05](img/M-datacleaning05.png)
 
 * **Tipe Engine:** Multi-Level Macro & Micro Classification Engine.
 * **Jumlah Keyword:** **919 Keywords** (+28.7% dibanding v4.0, +357% dibanding v3.0).
@@ -159,6 +169,12 @@ timeline
 ```
 Python_datacleaning_magang_inamikro/
 ├── README.md                      # Dokumentasi Master Gabungan (File ini)
+├── img/                           # Folder Screenshot Tampilan Interface Tiap Versi
+│   ├── M-datacleaning01.png
+│   ├── M-datacleaning02.png
+│   ├── M-datacleaning03.png
+│   ├── M-datacleaning04.png
+│   └── M-datacleaning05.png
 ├── M-datacleaning01/              # Pipeline v2.0 — Multi-stage cleaning (Baseline)
 │   ├── sql_cleaner.py
 │   └── README.md
@@ -238,9 +254,11 @@ python sql_merchant_cleaner.py
 
 ---
 
-## 👥 Informasi Pengembang
+## 👥 Informasi Pengembang & Lisensi
 
+* **Pengembang:** **Dikry AlJanata** (Data Engineering Intern — Inamikro)
 * **Project:** Magang Data Engineering — Inamikro Data Quality Engine
 * **Bahasa:** Python 3.8+
 * **Target Database:** MySQL 8.x / MariaDB 10.x
-* **Lisensi:** Internal Inamikro Internship Project
+* **Hak Cipta / Lisensi:** © 2026 **Dikry AlJanata**. Dibuat untuk keperluan magang Data Engineering di Inamikro.
+
